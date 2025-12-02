@@ -1,0 +1,36 @@
+C:\Users\ACER\OneDrive\Desktop\dotNet core\Employee details w Di\Employee details w Di\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\ACER\OneDrive\Desktop\dotNet core\Employee details w Di\Employee details w Di\bin\Debug\net8.0\appsettings.json
+C:\Users\ACER\OneDrive\Desktop\dotNet core\Employee details w Di\Employee details w Di\bin\Debug\net8.0\Employee details w Di.staticwebassets.endpoints.json
+C:\Users\ACER\OneDrive\Desktop\dotNet core\Employee details w Di\Employee details w Di\bin\Debug\net8.0\Employee details w Di.exe
+C:\Users\ACER\OneDrive\Desktop\dotNet core\Employee details w Di\Employee details w Di\bin\Debug\net8.0\Employee details w Di.deps.json
+C:\Users\ACER\OneDrive\Desktop\dotNet core\Employee details w Di\Employee details w Di\bin\Debug\net8.0\Employee details w Di.runtimeconfig.json
+C:\Users\ACER\OneDrive\Desktop\dotNet core\Employee details w Di\Employee details w Di\bin\Debug\net8.0\Employee details w Di.dll
+C:\Users\ACER\OneDrive\Desktop\dotNet core\Employee details w Di\Employee details w Di\bin\Debug\net8.0\Employee details w Di.pdb
+C:\Users\ACER\OneDrive\Desktop\dotNet core\Employee details w Di\Employee details w Di\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\ACER\OneDrive\Desktop\dotNet core\Employee details w Di\Employee details w Di\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\ACER\OneDrive\Desktop\dotNet core\Employee details w Di\Employee details w Di\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\ACER\OneDrive\Desktop\dotNet core\Employee details w Di\Employee details w Di\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\ACER\OneDrive\Desktop\dotNet core\Employee details w Di\Employee details w Di\obj\Debug\net8.0\Employee details w Di.csproj.AssemblyReference.cache
+C:\Users\ACER\OneDrive\Desktop\dotNet core\Employee details w Di\Employee details w Di\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\ACER\OneDrive\Desktop\dotNet core\Employee details w Di\Employee details w Di\obj\Debug\net8.0\Employee details w Di.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ACER\OneDrive\Desktop\dotNet core\Employee details w Di\Employee details w Di\obj\Debug\net8.0\Employee details w Di.AssemblyInfoInputs.cache
+C:\Users\ACER\OneDrive\Desktop\dotNet core\Employee details w Di\Employee details w Di\obj\Debug\net8.0\Employee details w Di.AssemblyInfo.cs
+C:\Users\ACER\OneDrive\Desktop\dotNet core\Employee details w Di\Employee details w Di\obj\Debug\net8.0\Employee details w Di.csproj.CoreCompileInputs.cache
+C:\Users\ACER\OneDrive\Desktop\dotNet core\Employee details w Di\Employee details w Di\obj\Debug\net8.0\Employee details w Di.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\ACER\OneDrive\Desktop\dotNet core\Employee details w Di\Employee details w Di\obj\Debug\net8.0\Employee details w Di.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\ACER\OneDrive\Desktop\dotNet core\Employee details w Di\Employee details w Di\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\ACER\OneDrive\Desktop\dotNet core\Employee details w Di\Employee details w Di\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\ACER\OneDrive\Desktop\dotNet core\Employee details w Di\Employee details w Di\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\ACER\OneDrive\Desktop\dotNet core\Employee details w Di\Employee details w Di\obj\Debug\net8.0\scopedcss\bundle\Employee details w Di.styles.css
+C:\Users\ACER\OneDrive\Desktop\dotNet core\Employee details w Di\Employee details w Di\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\ACER\OneDrive\Desktop\dotNet core\Employee details w Di\Employee details w Di\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\ACER\OneDrive\Desktop\dotNet core\Employee details w Di\Employee details w Di\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\ACER\OneDrive\Desktop\dotNet core\Employee details w Di\Employee details w Di\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\ACER\OneDrive\Desktop\dotNet core\Employee details w Di\Employee details w Di\obj\Debug\net8.0\swae.build.ex.cache
+C:\Users\ACER\OneDrive\Desktop\dotNet core\Employee details w Di\Employee details w Di\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\ACER\OneDrive\Desktop\dotNet core\Employee details w Di\Employee details w Di\obj\Debug\net8.0\Employee.90FFD20B.Up2Date
+C:\Users\ACER\OneDrive\Desktop\dotNet core\Employee details w Di\Employee details w Di\obj\Debug\net8.0\Employee details w Di.dll
+C:\Users\ACER\OneDrive\Desktop\dotNet core\Employee details w Di\Employee details w Di\obj\Debug\net8.0\refint\Employee details w Di.dll
+C:\Users\ACER\OneDrive\Desktop\dotNet core\Employee details w Di\Employee details w Di\obj\Debug\net8.0\Employee details w Di.pdb
+C:\Users\ACER\OneDrive\Desktop\dotNet core\Employee details w Di\Employee details w Di\obj\Debug\net8.0\Employee details w Di.genruntimeconfig.cache
+C:\Users\ACER\OneDrive\Desktop\dotNet core\Employee details w Di\Employee details w Di\obj\Debug\net8.0\ref\Employee details w Di.dll

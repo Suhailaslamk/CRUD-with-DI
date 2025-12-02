@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ACER\\OneDrive\\Desktop\\dotNet core\\Employee details w Di\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3E41E12E-966E-4F3E-B997-40A8540ED677}|Employee details w Di\\Employee details w Di.csproj|c:\\users\\acer\\onedrive\\desktop\\dotnet core\\employee details w di\\employee details w di\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E41E12E-966E-4F3E-B997-40A8540ED677}|Employee details w Di\\Employee details w Di.csproj|solutionrelative:employee details w di\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E41E12E-966E-4F3E-B997-40A8540ED677}|Employee details w Di\\Employee details w Di.csproj|c:\\users\\acer\\onedrive\\desktop\\dotnet core\\employee details w di\\employee details w di\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E41E12E-966E-4F3E-B997-40A8540ED677}|Employee details w Di\\Employee details w Di.csproj|solutionrelative:employee details w di\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E41E12E-966E-4F3E-B997-40A8540ED677}|Employee details w Di\\Employee details w Di.csproj|c:\\users\\acer\\onedrive\\desktop\\dotnet core\\employee details w di\\employee details w di\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E41E12E-966E-4F3E-B997-40A8540ED677}|Employee details w Di\\Employee details w Di.csproj|solutionrelative:employee details w di\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E41E12E-966E-4F3E-B997-40A8540ED677}|Employee details w Di\\Employee details w Di.csproj|c:\\users\\acer\\onedrive\\desktop\\dotnet core\\employee details w di\\employee details w di\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E41E12E-966E-4F3E-B997-40A8540ED677}|Employee details w Di\\Employee details w Di.csproj|solutionrelative:employee details w di\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E41E12E-966E-4F3E-B997-40A8540ED677}|Employee details w Di\\Employee details w Di.csproj|c:\\users\\acer\\onedrive\\desktop\\dotnet core\\employee details w di\\employee details w di\\employee details w di.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3E41E12E-966E-4F3E-B997-40A8540ED677}|Employee details w Di\\Employee details w Di.csproj|solutionrelative:employee details w di\\employee details w di.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\OneDrive\\Desktop\\dotNet core\\Employee details w Di\\Employee details w Di\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "Employee details w Di\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\ACER\\OneDrive\\Desktop\\dotNet core\\Employee details w Di\\Employee details w Di\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "Employee details w Di\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAcwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T13:38:07.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\OneDrive\\Desktop\\dotNet core\\Employee details w Di\\Employee details w Di\\Program.cs",
+              "RelativeDocumentMoniker": "Employee details w Di\\Program.cs",
+              "ToolTip": "C:\\Users\\ACER\\OneDrive\\Desktop\\dotNet core\\Employee details w Di\\Employee details w Di\\Program.cs",
+              "RelativeToolTip": "Employee details w Di\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T13:37:21.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\OneDrive\\Desktop\\dotNet core\\Employee details w Di\\Employee details w Di\\Services\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "Employee details w Di\\Services\\EmployeeService.cs",
+              "ToolTip": "C:\\Users\\ACER\\OneDrive\\Desktop\\dotNet core\\Employee details w Di\\Employee details w Di\\Services\\EmployeeService.cs",
+              "RelativeToolTip": "Employee details w Di\\Services\\EmployeeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T13:35:07.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\OneDrive\\Desktop\\dotNet core\\Employee details w Di\\Employee details w Di\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "Employee details w Di\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\ACER\\OneDrive\\Desktop\\dotNet core\\Employee details w Di\\Employee details w Di\\Models\\Employee.cs",
+              "RelativeToolTip": "Employee details w Di\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T13:32:47.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Employee details w Di",
+              "DocumentMoniker": "C:\\Users\\ACER\\OneDrive\\Desktop\\dotNet core\\Employee details w Di\\Employee details w Di\\Employee details w Di.csproj",
+              "RelativeDocumentMoniker": "Employee details w Di\\Employee details w Di.csproj",
+              "ToolTip": "C:\\Users\\ACER\\OneDrive\\Desktop\\dotNet core\\Employee details w Di\\Employee details w Di\\Employee details w Di.csproj",
+              "RelativeToolTip": "Employee details w Di\\Employee details w Di.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-02T13:32:00.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
